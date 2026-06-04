@@ -1,3 +1,4 @@
+
 # Evently - School Event Management System (Frontend)
 
 **Evently** is a modern web application designed to plan, organize, and participate in school activities. It aggregates all competitions, excursions, meetings, and cultural events into a single, clean schedule.
@@ -33,3 +34,9 @@ The project is built using **Next.js** (App Router), **TypeScript**, **shadcn/ui
 - **Language**: [TypeScript](https://www.typescriptlang.org/)
 - **Styling**: [Tailwind CSS](https://tailwindcss.com/)
 - **Forms & Validation**: `react-hook-form` + `zod` + `@hookform/resolvers`
+
+---
+
+<img width="1902" height="1068" alt="evently-landing" src="https://github.com/user-attachments/assets/fecbc79d-2761-4783-86b5-ede4a3c11fcb" />
+
+<img width="1902" height="1067" alt="evently" src="https://github.com/user-attachments/assets/1aaf4412-8fda-4cf2-844b-dee6cfbe2b2d" />
